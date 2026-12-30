@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matheus Freires | Backend Developer Java</title>
+  <meta name="description" content="Matheus Freires, desenvolvedor backend Java e Spring Boot em Fortaleza. APIs REST, Spring Security, JWT, PostgreSQL e Docker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <a href="#inicio" class="logo" aria-label="Início">
+      <span class="logo-bracket">&lt;</span>matheus<span class="accent">.freires</span><span class="logo-bracket">/&gt;</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#stack">Stack</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a href="#contato" class="btn btn-small btn-outline header-cta">Vamos conversar</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="status"><span class="dot"></span> Disponível para estágio ou vaga júnior</p>
+          <h1>
+            Matheus Freires
+            <span class="hero-role">Backend Developer<span class="accent">.</span></span>
+          </h1>
+          <p class="hero-desc">
+            Construo <strong>APIs REST em Java e Spring Boot</strong>, com autenticação JWT,
+            bancos relacionais e deploy com Docker. Estudante de Engenharia de Software em Fortaleza.
+          </p>
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary">Ver projetos <span aria-hidden="true">→</span></a>
+            <a href="curriculo-matheus-freires.pdf" class="btn btn-outline" download="Curriculo-Matheus-Freires.pdf">Baixar currículo</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/MatheusFreiresDev" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/matheusfreiress" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+            </a>
+            <a href="mailto:matheusfreires717@gmail.com" aria-label="E-mail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cliente de API interativo (no lugar da foto) -->
+        <div class="api-client reveal" aria-label="Exemplo de requisição para uma API">
+          <div class="api-top">
+            <span class="win-dots"><i></i><i></i><i></i></span>
+            <div class="api-tabs" role="tablist">
+              <button class="api-tab active" data-endpoint="perfil" role="tab">perfil</button>
+              <button class="api-tab" data-endpoint="stack" role="tab">stack</button>
+              <button class="api-tab" data-endpoint="projetos" role="tab">projetos</button>
+            </div>
+          </div>
+          <div class="api-request">
+            <span class="method get">GET</span>
+            <span class="api-url" id="apiUrl">/api/v1/matheus/perfil</span>
+            <span class="api-status" id="apiStatus">200 OK · 38ms</span>
+          </div>
+          <pre class="api-body"><code id="apiBody"></code><span class="caret"></span></pre>
+        </div>
+      </div>
+
+      <div class="container hero-stats reveal">
+        <div class="stat"><strong>20+</strong><span>repositórios públicos</span></div>
+        <div class="stat"><strong>5</strong><span>lojas atendidas pelo sistema que desenvolvi</span></div>
+        <div class="stat"><strong>5 mil</strong><span>peças por mês controladas</span></div>
+        <div class="stat"><strong>2027</strong><span>conclusão em Eng. de Software</span></div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">/01 <i></i> sobre</span>
+          <h2>Do suporte de TI ao <span class="accent">backend</span>.</h2>
+        </header>
+
+        <div class="about-grid">
+          <figure class="about-photo reveal">
+            <!-- Troque pela sua foto: salve como assets/foto.jpg -->
+            <img src="assets/foto.jpg" onerror="this.src='https://avatars.githubusercontent.com/u/183667662?v=4'" alt="Foto de Matheus Freires" />
+            <figcaption><span class="method get">GET</span> /matheus/foto.jpg</figcaption>
+          </figure>
+
+          <div class="about-text reveal">
+            <p>
+              Sou estudante de <strong>Engenharia de Software</strong> na UniAteneu e desenvolvedor backend
+              com foco em <strong>Java 17 e Spring Boot</strong>. Gosto de construir APIs bem organizadas:
+              arquitetura em camadas, DTOs, segurança com Spring Security e JWT, banco versionado com Flyway
+              e documentação com Swagger.
+            </p>
+            <p>
+              Hoje cuido da infraestrutura de TI de uma empresa de Fortaleza e desenvolvi o sistema que controla
+              a produção e a transferência de mercadorias entre as lojas. Ou seja: já escrevi código que
+              outras pessoas usam todo dia para trabalhar.
+            </p>
+
+            <ul class="about-facts">
+              <li><span>local</span>Fortaleza, CE · remoto, híbrido ou presencial</li>
+              <li><span>formação</span>Bacharelado em Eng. de Software · UniAteneu · dez/2027</li>
+              <li><span>idiomas</span>Português nativo · Inglês intermediário</li>
+              <li><span>busca</span>Estágio ou vaga júnior em backend</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIÊNCIA ============ -->
+    <section class="section section-alt" id="experiencia">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">/02 <i></i> experiência</span>
+          <h2>Onde eu já <span class="accent">coloquei código em uso</span>.</h2>
+        </header>
+
+        <article class="xp reveal">
+          <div class="xp-side">
+            <span class="xp-date">Fev 2025 · atual</span>
+            <h3>Romands</h3>
+            <p class="xp-role">Suporte de TI e Desenvolvimento de Sistemas</p>
+          </div>
+          <ul class="xp-list">
+            <li>Desenvolvi um <strong>sistema de gestão de produção</strong> em Java e JavaScript, que automatizou o controle do processo produtivo da empresa.</li>
+            <li>Gerenciei as <strong>transferências de mercadoria entre 5 lojas</strong>, com média de 5 mil peças por mês.</li>
+            <li>Sou responsável pela <strong>infraestrutura de TI</strong>: redes, configuração de computadores e suporte aos setores.</li>
+            <li>Atuo como <strong>ponto único de suporte técnico</strong>, resolvendo problemas de rede e hardware sem equipe de TI dedicada.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section" id="stack">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">/03 <i></i> stack</span>
+          <h2>As camadas que eu <span class="accent">domino</span>.</h2>
+          <p class="section-sub">Organizado do jeito que uma API é construída: da linguagem até o deploy.</p>
+        </header>
+
+        <div class="layers">
+          <div class="layer reveal">
+            <div class="layer-name"><span>01</span>Linguagens</div>
+            <div class="chips"><b>Java 17</b><b>JavaScript</b><b>SQL</b></div>
+          </div>
+          <div class="layer reveal">
+            <div class="layer-name"><span>02</span>Frameworks</div>
+            <div class="chips"><b>Spring Boot</b><b>Spring Security</b><b>Spring Data JPA</b><b>Hibernate</b><b>Spring Events</b><b>Node.js · Express</b></div>
+          </div>
+          <div class="layer reveal">
+            <div class="layer-name"><span>03</span>APIs e arquitetura</div>
+            <div class="chips"><b>REST</b><b>JWT</b><b>DTOs</b><b>Arquitetura em camadas</b><b>POO</b><b>Swagger / OpenAPI</b></div>
+          </div>
+          <div class="layer reveal">
+            <div class="layer-name"><span>04</span>Banco de dados</div>
+            <div class="chips"><b>PostgreSQL</b><b>MySQL</b><b>Flyway</b></div>
+          </div>
+          <div class="layer reveal">
+            <div class="layer-name"><span>05</span>Testes</div>
+            <div class="chips"><b>JUnit</b><b>Mockito</b></div>
+          </div>
+          <div class="layer reveal">
+            <div class="layer-name"><span>06</span>DevOps e ferramentas</div>
+            <div class="chips"><b>Docker</b><b>Maven</b><b>Git</b><b>GitHub</b><b>Deploy em produção</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="section section-alt" id="projetos">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">/04 <i></i> projetos</span>
+          <h2>APIs que eu <span class="accent">construí</span>.</h2>
+          <p class="section-sub">Os projetos principais, com as rotas reais de cada API.</p>
+        </header>
+
+        <!-- Projeto destaque 1 -->
+        <article class="project reveal">
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="badge badge-accent">Projeto principal</span>
+              <span class="badge badge-live"><span class="dot"></span> No ar</span>
+            </div>
+            <h3>indicaAI</h3>
+            <p class="project-desc">
+              API de recomendação de filmes com inteligência artificial. O usuário monta sua lista,
+              avalia o que assistiu e recebe recomendações personalizadas, com perfil público e reviews.
+            </p>
+            <ul class="project-features">
+              <li>Autenticação e autorização com Spring Security e JWT</li>
+              <li>PostgreSQL com JPA/Hibernate e migrations com Flyway</li>
+              <li>Integração com serviços externos via Spring WebFlux</li>
+              <li>Arquitetura em camadas com DTOs, Docker e deploy em produção</li>
+            </ul>
+            <div class="chips chips-small"><b>Java 17</b><b>Spring Boot 3</b><b>Spring Security</b><b>PostgreSQL</b><b>Flyway</b><b>Docker</b></div>
+            <div class="project-links">
+              <a href="https://indicaai-lemon.vercel.app/" class="btn btn-primary btn-small" target="_blank" rel="noopener">Ver projeto ↗</a>
+              <a href="https://github.com/MatheusFreiresDev/indicaAI" class="btn btn-outline btn-small" target="_blank" rel="noopener">Código da API</a>
+              <a href="https://github.com/MatheusFreiresDev/indicaAI-Front" class="link-arrow" target="_blank" rel="noopener">Front-end →</a>
+            </div>
+          </div>
+          <div class="endpoints">
+            <div class="endpoints-head"><span>indicaAI</span><span>rotas</span></div>
+            <ul>
+              <li><span class="method post">POST</span>/auth/cadastro</li>
+              <li><span class="method post">POST</span>/auth/login</li>
+              <li><span class="method get">GET</span>/movies/search</li>
+              <li><span class="method post">POST</span>/user-movies</li>
+              <li><span class="method patch">PATCH</span>/user-movies/{id}</li>
+              <li><span class="method post">POST</span>/reviews/{userMovieId}</li>
+              <li><span class="method get">GET</span>/recommendations/me</li>
+              <li><span class="method get">GET</span>/users/{username}/profile</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Projeto destaque 2 -->
+        <article class="project project-reverse reveal">
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="badge">API RESTful</span>
+            </div>
+            <h3>Sistema de Ordem de Serviço</h3>
+            <p class="project-desc">
+              API para gerenciar o ciclo de vida de ordens de serviço, com três perfis de acesso:
+              <strong>cliente</strong> abre e acompanha, <strong>executor</strong> aceita e avança o status,
+              <strong>admin</strong> controla tudo.
+            </p>
+            <ul class="project-features">
+              <li>JWT com controle de acesso por perfis (roles)</li>
+              <li>Notificações automáticas por e-mail com Events e Listeners do Spring</li>
+              <li>MySQL com JPA/Hibernate e migrations com Flyway</li>
+              <li>Documentação com Swagger/OpenAPI</li>
+            </ul>
+            <div class="chips chips-small"><b>Java 17</b><b>Spring Boot 3</b><b>Spring Security</b><b>MySQL</b><b>Flyway</b><b>Swagger</b></div>
+            <div class="project-links">
+              <a href="https://github.com/MatheusFreiresDev/SistemaDeOrdemDeServico" class="btn btn-primary btn-small" target="_blank" rel="noopener">Ver código</a>
+            </div>
+          </div>
+          <div class="endpoints">
+            <div class="endpoints-head"><span>ordem-de-servico</span><span>rotas</span></div>
+            <ul>
+              <li><span class="method post">POST</span>/auth/register</li>
+              <li><span class="method post">POST</span>/auth/login</li>
+              <li><span class="method get">GET</span>/os</li>
+              <li><span class="method post">POST</span>/os</li>
+              <li><span class="method put">PUT</span>/os/{id}/avancar-status</li>
+              <li><span class="method put">PUT</span>/os/{id}</li>
+              <li><span class="method delete">DELETE</span>/os/{id}</li>
+              <li><span class="method get">GET</span>/users</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Outros projetos -->
+        <div class="others-head reveal">
+          <h3>Outros projetos</h3>
+          <a href="https://github.com/MatheusFreiresDev?tab=repositories" target="_blank" rel="noopener" class="link-arrow">Ver todos no GitHub →</a>
+        </div>
+
+        <div class="cards">
+          <a class="card reveal" href="https://github.com/MatheusFreiresDev/cadeGrana-Back" target="_blank" rel="noopener">
+            <span class="card-type">API · Finanças</span>
+            <h4>cadeGrana</h4>
+            <p>Backend de controle financeiro pessoal: despesas, categorias, contas recorrentes com ocorrências e análise financeira.</p>
+            <div class="chips chips-small"><b>Java</b><b>Spring Boot</b><b>JPA</b></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card reveal" href="https://github.com/MatheusFreiresDev/pickDIFF" target="_blank" rel="noopener">
+            <span class="card-type">Desktop · Em desenvolvimento</span>
+            <h4>PickDiff</h4>
+            <p>Assistente de draft para League of Legends que analisa a composição dos times e sugere campeões da sua pool, explicando o porquê.</p>
+            <div class="chips chips-small"><b>Java</b><b>JavaFX</b><b>JUnit 5</b></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card reveal" href="https://github.com/MatheusFreiresDev/NodeJs-RBAC" target="_blank" rel="noopener">
+            <span class="card-type">API · Node.js</span>
+            <h4>Eventos Acadêmicos</h4>
+            <p>API de eventos, participantes e inscrições com JWT e controle de acesso por perfis (ADMIN, EDITOR e USER).</p>
+            <div class="chips chips-small"><b>Node.js</b><b>Express</b><b>MySQL</b><b>Swagger</b></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card reveal" href="https://github.com/MatheusFreiresDev/encurtadorUrl" target="_blank" rel="noopener">
+            <span class="card-type">API</span>
+            <h4>Encurtador de URLs</h4>
+            <p>Gera códigos de 6 caracteres, reaproveita URLs já encurtadas, redireciona com 302 e expira links em 5 dias.</p>
+            <div class="chips chips-small"><b>Java</b><b>Spring Boot</b><b>MySQL</b></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card reveal" href="https://github.com/MatheusFreiresDev/MovieFlix" target="_blank" rel="noopener">
+            <span class="card-type">API</span>
+            <h4>MovieFlix</h4>
+            <p>API de filmes, categorias e serviços de streaming, com cadastro, login e rotas protegidas por JWT.</p>
+            <div class="chips chips-small"><b>Java</b><b>Spring Security</b><b>PostgreSQL</b></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="card reveal" href="https://github.com/MatheusFreiresDev/AgendamentoInteligente" target="_blank" rel="noopener">
+            <span class="card-type">API · Saúde</span>
+            <h4>Agendamento Inteligente</h4>
+            <p>Backend para clínica com pacientes, médicos e agendamentos de consultas, com relacionamentos e CRUD completo.</p>
+            <div class="chips chips-small"><b>Java</b><b>Spring Data JPA</b><b>H2</b></div>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section contact" id="contato">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-tag">/05 <i></i> contato</span>
+          <h2 class="contact-title">Bora construir<br />alguma <span class="accent">coisa</span>?</h2>
+          <p class="section-sub">Estou disponível para estágio ou vaga júnior em backend, projetos freelance e novas conexões.</p>
+        </header>
+
+        <div class="contact-mail reveal">
+          <a href="mailto:matheusfreires717@gmail.com">matheusfreires717@gmail.com</a>
+          <button class="btn btn-outline btn-small" id="copyMail" data-mail="matheusfreires717@gmail.com">Copiar e-mail</button>
+        </div>
+
+        <div class="contact-links reveal">
+          <a href="https://www.linkedin.com/in/matheusfreiress" target="_blank" rel="noopener"><span>LinkedIn</span><small>/in/matheusfreiress</small></a>
+          <a href="https://github.com/MatheusFreiresDev" target="_blank" rel="noopener"><span>GitHub</span><small>@MatheusFreiresDev</small></a>
+          <a href="https://wa.me/5585986954235?text=Ol%C3%A1%20Matheus%2C%20vi%20seu%20portf%C3%B3lio." target="_blank" rel="noopener"><span>WhatsApp</span><small>(85) 98695-4235</small></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Matheus Freires</span>
+      <span class="mono">feito com HTML, CSS e JavaScript · <a href="#inicio">voltar ao topo ↑</a></span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
